@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-11-26T16:51:59Z",
+    "timestamp_osm_base": "2026-12-06T23:44:03Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -5386,6 +5386,31 @@
   }
 },
 {
+  "type": "node",
+  "id": 14426987093,
+  "lat": 3.1499272,
+  "lon": 101.7166603,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity": "6",
+    "fee": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14429174138,
+  "lat": 3.1913529,
+  "lon": 101.6678130,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "2",
+    "covered": "no",
+    "fee": "yes",
+    "name": "BYD Flash Charging"
+  }
+},
+{
   "type": "way",
   "id": 1189698698,
   "center": {
@@ -5727,6 +5752,7 @@
     "email": "support@chargesini.com",
     "fee": "yes",
     "motorcar": "yes",
+    "name": "ChargeSini Target Grand Supermarket Kluang",
     "opening_hours": "24/7",
     "payment:cash": "no",
     "payment:contactless": "yes",
@@ -5736,7 +5762,8 @@
     "payment:visa": "yes",
     "phone": "+60 11-1638 1880",
     "socket:type2": "2",
-    "website": "https://www.chargesini.com/"
+    "website": "https://www.chargesini.com/",
+    "wikimedia_commons": "File:ChargeSini (Target Grand Supermarket Kluang).jpg"
   }
 },
 {
@@ -5756,7 +5783,7 @@
     "payment:app": "yes",
     "payment:credit_cards": "yes",
     "payment:debit_cards": "yes",
-    "plugtype": "DC"
+    "socket:type_combo": "yes"
   }
 },
 {
@@ -5776,7 +5803,7 @@
     "payment:app": "yes",
     "payment:credit_cards": "yes",
     "payment:debit_cards": "yes",
-    "plugtype": "AC"
+    "socket:type2": "yes"
   }
 }
 
