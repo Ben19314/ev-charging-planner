@@ -1,8 +1,8 @@
 {
   "version": 0.6,
-  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "generator": "Overpass API 0.7.62.4 2390de5a",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-06T23:44:03Z",
+    "timestamp_osm_base": "2026-12-14T07:15:38Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -5408,6 +5408,49 @@
     "covered": "no",
     "fee": "yes",
     "name": "BYD Flash Charging"
+  }
+},
+{
+  "type": "node",
+  "id": 14465293546,
+  "lat": 4.8474162,
+  "lon": 100.7381398,
+  "tags": {
+    "amenity": "charging_station",
+    "name": "JomCharge",
+    "operator": "JomCharge"
+  }
+},
+{
+  "type": "node",
+  "id": 14465293547,
+  "lat": 4.8474317,
+  "lon": 100.7381639,
+  "tags": {
+    "amenity": "charging_station",
+    "name": "JomCharge",
+    "operator": "JomCharge"
+  }
+},
+{
+  "type": "node",
+  "id": 14465293548,
+  "lat": 4.8474447,
+  "lon": 100.7381820,
+  "tags": {
+    "amenity": "charging_station",
+    "name": "JomCharge",
+    "operator": "JomCharge"
+  }
+},
+{
+  "type": "node",
+  "id": 14485926215,
+  "lat": 1.8662345,
+  "lon": 103.1091057,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "ChargeSini Charging Station"
   }
 },
 {
